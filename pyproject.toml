@@ -32,7 +32,7 @@ plot = [
 
 [dependency-groups]
 test = [
-    "pytest>=8.0,<9.0",
+    "pytest>=9.0",
     "pytest-cov>=6.0,<7.0",
     "pytest-timeout>=2.0,<3.0",
 ]
