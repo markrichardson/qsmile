@@ -80,6 +80,10 @@ exclude = ["tests"]
 omit-covered-files = false
 
 [tool.rhiza-task]
+# matplotlib 3.11 includes FreeType's dual-license text in its metadata; the
+# bundled copy uses FTL. SciPy also includes GCC runtime (with its linking
+# exception) and libquadmath license text. Both trigger the partial GPL match.
+license-ignore-packages = ["matplotlib", "scipy"]
 # Override source folder to only check src/ for docstring coverage
 # Tests are excluded since they have lower documentation requirements
 source-folder = "src"
