@@ -4,6 +4,7 @@ Security Notes:
 - S101 (assert usage): Asserts are appropriate in test code for validating conditions
 """
 
-import matplotlib as mpl
+import os
 
-mpl.use("Agg")
+# Keep plots headless without importing the optional plotting dependency.
+os.environ["MPLBACKEND"] = "Agg"
