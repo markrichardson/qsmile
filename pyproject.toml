@@ -87,12 +87,8 @@ license-ignore-packages = ["matplotlib", "scipy"]
 # Override source folder to only check src/ for docstring coverage
 # Tests are excluded since they have lower documentation requirements
 source-folder = "src"
-
-[tool.rhiza-task.docs-coverage]
-# Override default 100% requirement to match current project coverage
-# src/ folder has 90.9% coverage, so 89% threshold is appropriate
-# TODO: Gradually increase this toward 100%
-args = ["--fail-under", "89", "--ignore-init-method", "--ignore-magic", "src"]
+# Keep the existing documentation coverage floor when running Rhiza tasks.
+docs-coverage-fail-under = 89
 
 [tool.bumpversion]
 current_version = "0.0.2"
