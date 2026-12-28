@@ -79,8 +79,8 @@ def _calibrate_forward_df(
         msg = "put-call parity calibration failed to converge"
         raise RuntimeError(msg)
 
-    D_val = float(df.value)
-    F_val = float(df_times_f.value) / D_val
+    D_val = float(np.asarray(df.value).item())
+    F_val = float(np.asarray(df_times_f.value).item()) / D_val
 
     return F_val, D_val
 
