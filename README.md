@@ -3,7 +3,7 @@
 # qsmile
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE.md)
-[![Python versions](https://img.shields.io/badge/Python-3.11%20•%203.12%20•%203.13-blue?logo=python)](https://www.python.org/)
+[![Python versions](https://img.shields.io/badge/Python-3.11%20•%203.12%20•%203.13%20•%203.14%20•%203.15-blue?logo=python)](https://www.python.org/)
 [![PyPI - Version](https://img.shields.io/pypi/v/qsmile.svg)](https://pypi.org/project/qsmile/)
 
 ![Github](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github)
